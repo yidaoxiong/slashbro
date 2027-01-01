@@ -57,8 +57,20 @@ const loginTitle = one('#signin-title');
 let who = null, revision = 0;
 const web = document.location.hostname === 'www.slashbro.top';
 const connected = ['wealth','copilot','english-slashword'];
-const targetApp = new URL(location.href).searchParams.get('app');
-const returnApp = connected.includes(targetApp) ? 'https://' + targetApp + '.slashbro.top/_account/' : '';
+const params = new URL(location.href).searchParams;
+const targetApp = params.get('app');
+// Allow known courses only. Never redirect to a URL supplied by the browser.
+const lessons = new Map([
+  ['chinese-review', ['/', '/?lesson=am', '/?lesson=pm']],
+  ['maths-review', ['/', '/pm/', '/exam/']],
+  ['math-review', ['/', '/pm/', '/exam/']],
+  ['english-review', ['/', '/jan1', '/jan2', '/jan1.html', '/jan2.html']],
+]);
+const allowed = lessons.get(targetApp);
+const back = params.get('back');
+const destination = allowed ? (allowed.includes(back) ? back : '/') :
+  connected.includes(targetApp) ? '/_account/' : '';
+const returnApp = destination ? 'https://' + targetApp + '.slashbro.top' + destination : '';
 let returning = Boolean(returnApp) && web;
 account.hidden = !web;
 
