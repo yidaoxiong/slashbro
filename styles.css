@@ -43,7 +43,7 @@ h1 em svg{position:absolute;width:101%;height:.194em;bottom:-.113em;left:.04em;s
 .lucky svg path{stroke-linejoin:round}
 .hero-mark{position:relative;display:grid;place-items:center;margin:-4.5% -6.5% -3.5% -5%;isolation:isolate;pointer-events:none}
 .hero-mark:after{content:"";position:absolute;bottom:5.5%;width:87%;height:20%;border-radius:100%;z-index:-1;background:radial-gradient(ellipse,#26383934,transparent 69%)}
-.hero-mark img{width:100%;position:relative;filter:drop-shadow(0 16px 11px #45381616)}
+.hero-mark picture{width:100%}.hero-mark img{width:100%;position:relative;filter:drop-shadow(0 16px 11px #45381616)}
 .sky{position:absolute;top:1%;width:100%;height:99%;overflow:visible;stroke:none}
 .route{stroke:#3b8080;opacity:.52;stroke-dasharray:4 7;stroke-width:1.45}
 .spark{fill:#f6b331}.teal{fill:#379e9d}
