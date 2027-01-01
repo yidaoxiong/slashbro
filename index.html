@@ -1,395 +1,201 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Slashbro · 一刀兄的数字游乐场</title>
-    <meta name="description" content="Slashbro 的个人网页实验室：实用工具、小游戏与创意作品。">
-    <meta name="theme-color" content="#f2f0e9">
-    <link rel="canonical" href="https://www.slashbro.top/">
-    <link rel="icon" href="/slashbro-icon.png?v=20260815b" type="image/png">
-    <link rel="apple-touch-icon" href="/slashbro-icon.png?v=20260815b">
-    <link rel="stylesheet" href="/styles.css?v=20260921a">
-
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="zh_CN">
-    <meta property="og:site_name" content="Slashbro">
-    <meta property="og:title" content="Slashbro · 一刀兄的数字游乐场">
-    <meta property="og:description" content="十七个入口，各有各的好玩。浏览 Slashbro 的工具、学习、工作与创意作品。">
-    <meta property="og:url" content="https://www.slashbro.top/">
-    <meta property="og:image" content="https://www.slashbro.top/og.png">
-    <meta property="og:image:width" content="1733">
-    <meta property="og:image:height" content="910">
-    <meta property="og:image:alt" content="Slashbro · 把好用，做成日常。">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Slashbro · 一刀兄的数字游乐场">
-    <meta name="twitter:description" content="十七个入口，各有各的好玩。">
-    <meta name="twitter:image" content="https://www.slashbro.top/og.png">
-  </head>
-  <body>
-    <main id="top">
-      <header class="site-header">
-        <a class="brand" href="#top" aria-label="Slashbro 首页">
-          <img src="/slashbro-english-lockup.png?v=20260815b" alt="Slashbro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcfaf4">
+  <title>Slashbro · 一刀兄的数字游乐场</title>
+  <meta name="description" content="一刀兄的数字游乐场。发现好用的小工具、每天的学习练习和随时能玩一局的小游戏。">
+  <link rel="canonical" href="https://www.slashbro.top/">
+  <link rel="icon" href="/static/icon.png">
+  <link rel="apple-touch-icon" href="/static/icon.png">
+  <link rel="stylesheet" href="/styles.css?v=27.1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Slashbro · 一刀兄的数字游乐场">
+  <meta property="og:description" content="22 个入口，各有各的好玩。">
+  <meta property="og:url" content="https://www.slashbro.top/">
+  <meta property="og:image" content="https://www.slashbro.top/og.png?v=27.1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="一刀兄的数字游乐场，22 个作品入口">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="/park.js?v=27.1" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#projects">跳到全部作品</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#top"><img src="/static/brand.png" width="480" height="140" alt="Slashbro 首页"></a>
+    <nav aria-label="主导航">
+      <a href="#projects" class="count"><i></i>22 PROJECTS <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16 M5 13l7 7 7-7"/></svg></a>
+      <button class="account" type="button" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z M4 21a8 7 0 0 1 16 0"/></svg><span>登录</span></button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><b aria-hidden="true"></b> PERSONAL WEB LAB</p>
+        <h1 id="hero-title">一刀兄的<br>数字<em>游乐场<svg aria-hidden="true" viewBox="0 0 240 16" preserveAspectRatio="none"><path d="M4 12 Q109 -2 234 10" stroke-width="7"/></svg></em></h1>
+        <p class="intro">把好用，做成日常。<br class="short">小工具、小游戏，还有一点奇思妙想。</p>
+        <div class="actions">
+          <a class="primary" href="#projects">浏览全部作品 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16 M5 13l7 7 7-7"/></svg></a>
+          <button class="lucky" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7l15-5 5 15-15 5z M7.3 9.3v.1 M12 12v.1 M16.7 14.7v.1"/></svg>随机逛逛</button>
+        </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <svg class="sky" viewBox="0 0 720 540" fill="none">
+          <path class="route" d="M0 248C-5 180 26 143 84 148S146 208 91 194C33 179 66 115 111 109 M581 107Q684 72 690 213"/>
+          <path class="spark" d="M590 42Q592 63 610 65 592 68 590 88 588 68 570 65 588 62 590 42M54 277Q56 292 68 293 56 295 54 309 52 295 39 293 52 291 54 277"/>
+          <path class="spark teal" d="M83 28Q85 42 98 44 85 45 83 60 80 45 67 44 80 42 83 28M651 258Q653 275 668 277 653 280 651 295 649 280 634 277 649 274 651 258"/>
+        </svg>
+        <img src="/static/park-640.webp" srcset="/static/park-640.webp 640w, /static/park-1280.webp 1280w" sizes="(max-width: 725px) 95vw, (max-width: 1380px) 52vw, 710px" width="1280" height="1040" fetchpriority="high" alt="">
+      </div>
+    </section>
+    <section id="projects" class="projects wrap" aria-labelledby="all-title">
+      <div class="toolbar">
+        <h2 id="all-title">全部作品 <span id="n" aria-live="polite">22</span></h2>
+        <label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0Z M15.6 15.6 21 21"/></svg><input id="search" type="search" placeholder="搜索作品" aria-label="搜索作品、用途或域名" autocomplete="off"><kbd>/</kbd></label>
+      </div>
+      <div class="pills" role="group" aria-label="按主题筛选">
+        <button class="pill" type="button" aria-pressed="true" data-group="all"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>全部</button><button type="button" class="pill tools" data-group="tools" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18v14H3z M9 7V4h6v3 M3 12q9 4 18 0 M12 12v4"/></svg>效率工具</button><button type="button" class="pill travel" data-group="travel" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12l17-8-6 17-3-7-8-2z M11 14l9-10"/></svg>旅行出行</button><button type="button" class="pill studio" data-group="studio" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 7h2l2-3h6l2 3h2q2 0 2 2v9q0 2-2 2H5q-2 0-2-2V9q0-2 2-2Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0Z"/></svg>影像创作</button><button type="button" class="pill study" data-group="study" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7Q7 4 2 5v14q5-1 10 2 5-3 10-2V5q-5-1-10 2v14"/></svg>学习成长</button><button type="button" class="pill life" data-group="life" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 11L12 3l10 8 M5 10v11h5v-6h4v6h5V10"/></svg>日常生活</button><button type="button" class="pill fun" data-group="fun" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6h10q3 0 4 4l1 7q.2 4-3 2l-4-3H9l-4 3q-3 2-3-2l1-7q1-4 4-4Z M6 11h4 M8 9v4 M15 12h.2 M18 10h.2"/></svg>游戏乐园</button>
+      </div>
+      <div class="project-grid">
+        <a class="card travel" data-category="travel" data-keys="时区 电话 约会 跨国 UTC" href="https://time.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>旅行出行</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/time.webp"></div>
+          <h3>全球会议时间</h3><p>对照世界时钟，找到合适的会议时间。</p>
         </a>
-        <a class="project-count" href="#projects">
-          <span class="live-dot"></span>
-          <span>17 PROJECTS</span>
-          <b aria-hidden="true">↓</b>
+        <a class="card tools" data-category="tools" data-keys="任务 计划 工作 备忘 事项" href="https://slashlist.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>效率工具</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/slashlist.webp"></div>
+          <h3>SlashList</h3><p>把待办、日程和灵感放进一张清单。</p>
         </a>
-      </header>
-
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">PERSONAL WEB LAB · 2026</p>
-          <h1 id="hero-title">把好用，<br><em>做成日常。</em></h1>
-          <p class="hero-intro">
-            这里是 Slashbro 的个人网页实验室。小工具、小游戏和临时冒出的灵感，
-            都在这里慢慢长成可以打开、可以分享的作品。
-          </p>
-          <a class="hero-cta" href="#projects">浏览全部作品 <span aria-hidden="true">↘</span></a>
-        </div>
-
-        <div class="hero-mark" aria-hidden="true">
-          <div class="mark-orbit orbit-one"></div>
-          <div class="mark-orbit orbit-two"></div>
-          <img class="hero-logo" src="/slashbro-icon.png?v=20260815b" alt="">
-          <p><span>ONE SLASH</span><span>MANY WORLDS</span></p>
-        </div>
-      </section>
-
-      <section class="projects" id="projects" aria-label="Slashbro 子网页">
-        <div class="section-intro">
-          <p class="eyebrow">SELECTED WORKS</p>
-          <h2>十七个入口，<br>各有各的好玩。</h2>
-          <p>按主题浏览，点击卡片即可前往对应子网页。</p>
-        </div>
-
-        <section class="project-group" aria-labelledby="group-life">
-          <header class="group-header">
-            <span>02</span>
-            <div>
-              <h3 id="group-life">生活与效率</h3>
-              <p>Life &amp; Productivity</p>
-            </div>
-          </header>
-
-          <div class="project-grid project-grid--life">
-            <a class="project-card card-menu" href="https://menu.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开菜单">
-              <div class="card-meta"><span>DAILY CHOICE</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-menu" aria-hidden="true">
-                <div class="menu-ticket">
-                  <span class="ticket-label">TODAY'S PICK</span>
-                  <strong>吃点好的</strong>
-                  <div class="ticket-lines"><i></i><i></i><i></i></div>
-                </div>
-                <span class="menu-stamp">01</span>
-              </div>
-              <div class="card-copy">
-                <div><p>菜单</p><h4>Menu</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">把每天的选择收进一份清爽菜单，让生活少一点犹豫，多一点从容。</p>
-              <span class="card-domain">menu.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-time" href="https://time.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开全球会议时间">
-              <div class="card-meta"><span>TIME ZONE TOOL</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-time" aria-hidden="true">
-                <div class="time-line"><span>SHA</span><b>10:24</b></div>
-                <div class="time-line muted-time"><span>NYC</span><b>22:24</b></div>
-                <div class="timezone-rule"><span></span><i></i><span></span><i></i><span></span></div>
-              </div>
-              <div class="card-copy">
-                <div><p>全球会议时间</p><h4>World Time</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">跨越时区安排会议，在同一条时间线上看清每个城市的此刻。</p>
-              <span class="card-domain">time.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-wealth" href="https://wealth.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开我的记账小管家">
-              <div class="card-meta"><span>MONEY JOURNAL</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-wealth" aria-hidden="true">
-                <div class="wealth-balance"><span>TOTAL ASSETS</span><strong>¥ 12,680</strong></div>
-                <div class="wealth-ledger"><span><i></i>现金</span><b>+</b><span><i></i>基金</span><b>=</b><span><i></i>总资产</span></div>
-                <span class="wealth-note">EARN · SAVE · GROW</span>
-              </div>
-              <div class="card-copy">
-                <div><p>我的记账小管家</p><h4>Wealth</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">记录资产、赚钱与日常开支，用清晰的数字认识金钱，让每一次积累都有迹可循。</p>
-              <span class="card-domain">wealth.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-qrcode" href="https://qrcode.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开二维码标志工坊">
-              <div class="card-meta"><span>QR LOGO STUDIO</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-qrcode" aria-hidden="true">
-                <div class="qr-canvas"><i></i><i></i><i></i><span>SLASHBRO</span></div>
-                <div class="qr-caption"><strong>SCAN / SHARE</strong><span>LOGO + TEXT + QR</span></div>
-              </div>
-              <div class="card-copy">
-                <div><p>二维码标志工坊</p><h4>QR Studio</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">生成带 Logo 与文字说明的二维码，把品牌、链接和分享信息装进一张清晰的图里。</p>
-              <span class="card-domain">qrcode.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-slashpack" href="https://slashpack.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开一刀行囊">
-              <div class="card-meta"><span>TRAVEL PACKING</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-slashpack" aria-hidden="true">
-                <div class="slashpack-case">
-                  <span class="case-handle"></span>
-                  <span class="case-slash"></span>
-                  <strong>SP</strong>
-                </div>
-                <div class="slashpack-route"><span>SHA</span><i></i><span>TEX</span><i></i><span>MTY</span></div>
-                <span class="slashpack-label">PACK SMART / MOVE LIGHT</span>
-              </div>
-              <div class="card-copy">
-                <div><p>一刀行囊</p><h4>SlashPack</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">根据目的地、季节、行程与当地库存，生成可编辑的差旅行李清单。</p>
-              <span class="card-domain">slashpack.slashbro.top</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="project-group" aria-labelledby="group-learn">
-          <header class="group-header">
-            <span>01</span>
-            <div>
-              <h3 id="group-learn">学习与成长</h3>
-              <p>Learn &amp; Grow</p>
-            </div>
-          </header>
-
-          <div class="project-grid project-grid--learning">
-            <a class="project-card card-maths" href="https://maths.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开小小口算家">
-              <div class="card-meta"><span>MENTAL MATH</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-maths" aria-hidden="true">
-                <div class="maths-equation"><span>27</span><b>+</b><span>15</span><i>=</i><strong>42</strong></div>
-                <div class="maths-steps"><i></i><i></i><i></i><i></i><i></i></div>
-                <span class="maths-note">每天一点点，计算更准确</span>
-              </div>
-              <div class="card-copy">
-                <div><p>小小口算家</p><h4>Maths</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">用加减、乘除和技巧速算，把每天的小练习变成看得见的进步。</p>
-              <span class="card-domain">maths.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-verb" href="https://verb.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开动词星球">
-              <div class="card-meta"><span>VERB MEMORY</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-verb" aria-hidden="true">
-                <div class="verb-forms"><span>V1<br><b>go</b></span><i>→</i><span>V2<br><b>went</b></span><i>→</i><span>V3<br><b>gone</b></span></div>
-                <div class="verb-stars"><i></i><i></i><i></i><i></i><i></i></div>
-                <span class="verb-note">RECALL · REPEAT · REMEMBER</span>
-              </div>
-              <div class="card-copy">
-                <div><p>动词星球</p><h4>Verb Memory</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">用 Anki 式复习节奏记住动词变化，让 V1、V2、V3 在一次次回忆中真正熟悉。</p>
-              <span class="card-domain">verb.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-chinese" href="https://chinese.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开五上语文记忆卡">
-              <div class="card-meta"><span>CHINESE MEMORY</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-chinese" aria-hidden="true">
-                <span class="chinese-grade">五年级上册</span>
-                <div class="hanzi-stack"><b>山</b><b>河</b><b>日</b><b>月</b></div>
-                <span class="chinese-note">READ · RECALL · MASTER</span>
-              </div>
-              <div class="card-copy">
-                <div><p>五上语文·记忆卡</p><h4>Chinese</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">把五年级上册语文知识装进可反复翻看的记忆卡，让积累更轻松，也更牢靠。</p>
-              <span class="card-domain">chinese.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-typing" href="https://typing.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开键盘英雄打字练习">
-              <div class="card-meta"><span>KEYBOARD PRACTICE</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-typing" aria-hidden="true">
-                <div class="typing-keyboard"><i>Q</i><i>W</i><i>E</i><i>R</i><i>T</i><i>Y</i><i>U</i><i>I</i><i>O</i><i>P</i></div>
-                <div class="typing-line"><span>KEYBOARD HERO</span><b>98%</b></div>
-                <div class="typing-meter"><i></i></div>
-              </div>
-              <div class="card-copy">
-                <div><p>键盘英雄</p><h4>Typing</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">用一局局有节奏的练习熟悉键盘，让准确和速度一起稳步升级。</p>
-              <span class="card-domain">typing.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-grammar" href="https://english-grammar.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开 Grammar Daily 英语语法练习">
-              <div class="card-meta"><span>ENGLISH GRAMMAR</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-grammar" aria-hidden="true">
-                <span class="grammar-label">CHOOSE THE RIGHT WORD</span>
-                <div class="grammar-sentence">She <b>goes</b> to school.</div>
-                <div class="grammar-options"><span>go</span><span class="is-correct">goes</span><span>going</span></div>
-              </div>
-              <div class="card-copy">
-                <div><p>每日英语语法</p><h4>Grammar</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">每天完成一组语法练习，在选择、填空和复盘中，把规则慢慢练成语言直觉。</p>
-              <span class="card-domain">english-grammar.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-slashword" href="https://english-slashword.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开 SlashWord 背单词">
-              <div class="card-meta"><span>VOCABULARY TRAINER</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-slashword" aria-hidden="true">
-                <span class="slashword-kicker">WORD OF THE MOMENT</span>
-                <strong class="slashword-word">curious</strong>
-                <div class="slashword-meaning"><span>adj.</span><b>好奇的</b></div>
-                <div class="slashword-progress"><i></i><span>12 / 20</span></div>
-              </div>
-              <div class="card-copy">
-                <div><p>SlashWord 背单词</p><h4>SlashWord</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">把英语单词放进轻量、专注的记忆节奏里，通过一次次回忆建立真正牢固的词汇量。</p>
-              <span class="card-domain">english-slashword.slashbro.top</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="project-group" aria-labelledby="group-work">
-          <header class="group-header">
-            <span>03</span>
-            <div>
-              <h3 id="group-work">工作</h3>
-              <p>Work &amp; Business</p>
-            </div>
-          </header>
-
-          <div class="project-grid project-grid--work">
-            <a class="project-card card-pallet" href="https://packager.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开打托规划工具">
-              <div class="card-meta"><span>PALLET PLANNER</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-pallet" aria-hidden="true">
-                <span class="tile tile-a"></span>
-                <span class="tile tile-b"></span>
-                <span class="tile tile-c"></span>
-                <span class="tile tile-d"></span>
-                <span class="tile tile-e"></span>
-                <span class="pallet-word">PKG.</span>
-              </div>
-              <div class="card-copy">
-                <div><p>打托规划工具</p><h4>Packager</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">选择产品、数量和托盘规格，自动生成清晰直观的最优打托方案。</p>
-              <span class="card-domain">packager.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-leads" href="https://leads.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开 Expo Leads 展会客户线索工具">
-              <div class="card-meta"><span>ON-SITE CRM</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-leads" aria-hidden="true">
-                <div class="leads-top"><span>EXPO LEADS</span><b>08</b></div>
-                <div class="leads-list"><span><i>AA</i><b>Priority lead</b><em>NEW</em></span><span><i>MX</i><b>Distributor</b><em>SYNC</em></span><span><i>US</i><b>Project inquiry</b><em>NEW</em></span></div>
-              </div>
-              <div class="card-copy">
-                <div><p>展会客户线索</p><h4>Expo Leads</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">在展会现场快速记录客户、需求与跟进重点，让每一条线索都能及时同步和回顾。</p>
-              <span class="card-domain">leads.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-inquiry" href="https://cooperation-inquiry-freskool.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开 Freskool 合作询价登记">
-              <div class="card-meta"><span>FRESKOOL INQUIRY</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-inquiry" aria-hidden="true">
-                <span class="inquiry-brand">FRESKOOL</span>
-                <div class="inquiry-flow"><span><b>01</b> BADGE</span><i>→</i><span><b>02</b> DETAILS</span><i>→</i><span><b>03</b> QR</span></div>
-                <div class="inquiry-code"><i></i><i></i><i></i><b>READY</b></div>
-              </div>
-              <div class="card-copy">
-                <div><p>Freskool 合作询价</p><h4>Inquiry</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">从胸卡拍摄、合作信息登记到二维码交付，把展会询价流程收进一个清晰入口。</p>
-              <span class="card-domain">cooperation-inquiry-freskool.slashbro.top</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="project-group" aria-labelledby="group-play">
-          <header class="group-header">
-            <span>04</span>
-            <div>
-              <h3 id="group-play">创作与玩乐</h3>
-              <p>Create &amp; Play</p>
-            </div>
-          </header>
-
-          <div class="project-grid">
-            <a class="project-card card-dino" href="https://dinosaur-run.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开霸王龙跑酷">
-              <div class="card-meta"><span>WEB GAME</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-dino" aria-hidden="true">
-                <span class="sun"></span>
-                <span class="dino-word">RUN!</span>
-                <div class="dino-ground"><span></span><span></span><span></span></div>
-              </div>
-              <div class="card-copy">
-                <div><p>霸王龙跑酷</p><h4>Dinosaur Run</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">穿过沙漠、城市、海面与天空，来一局随时可以开始的像素跑酷。</p>
-              <span class="card-domain">dinosaur-run.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-helicopter" href="https://helicopter.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开峡谷直升机">
-              <div class="card-meta"><span>FLIGHT GAME</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-helicopter" aria-hidden="true">
-                <span class="heli-sun"></span>
-                <span class="heli-rotor"></span>
-                <span class="heli-body"><i></i></span>
-                <span class="heli-tail"></span>
-                <span class="canyon canyon-left"></span>
-                <span class="canyon canyon-right"></span>
-                <span class="heli-distance">0000 m</span>
-              </div>
-              <div class="card-copy">
-                <div><p>峡谷直升机</p><h4>Helicopter</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">轻点空格起飞，在不断收窄的峡谷中稳住高度，飞得更远一点。</p>
-              <span class="card-domain">helicopter.slashbro.top</span>
-            </a>
-
-            <a class="project-card card-design" href="https://design.slashbro.top" target="_blank" rel="noreferrer" aria-label="打开 DESIGN.md 品牌示例库">
-              <div class="card-meta"><span>BRAND REFERENCE</span><span class="card-status"><i></i> LIVE</span></div>
-              <div class="visual visual-design" aria-hidden="true">
-                <span class="design-label">DESIGN.md</span>
-                <div class="design-swatches"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="design-rule"><span>BRAND EXAMPLES</span><b>↗</b></div>
-              </div>
-              <div class="card-copy">
-                <div><p>品牌示例库</p><h4>Design</h4></div>
-                <span class="card-arrow" aria-hidden="true">↗</span>
-              </div>
-              <p class="card-description">沉淀品牌设计中的好点子与参考案例，在一次次观看中找到自己的视觉语言。</p>
-              <span class="card-domain">design.slashbro.top</span>
-            </a>
-          </div>
-        </section>
-      </section>
-
-      <footer>
-        <div class="footer-brand">
-          <img src="/slashbro-icon.png?v=20260815b" alt="">
-          <div><strong>SLASHBRO</strong><span>一刀兄的数字游乐场</span></div>
-        </div>
-        <p>DESIGNED &amp; BUILT WITH CURIOSITY</p>
-        <a href="#top">回到顶部 ↑</a>
-      </footer>
-    </main>
-  </body>
+        <a class="card life" data-category="life" data-keys="菜单 早餐 午饭 晚饭 吃什么 饮食 做饭" href="https://menu.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>日常生活</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/menu.webp"></div>
+          <h3>家庭菜谱生成器</h3><p>选好食材，安排一家人的一日三餐。</p>
+        </a>
+        <a class="card fun" data-category="fun" data-keys="消除 积木 休闲" href="https://tetris.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>游戏乐园</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/tetris.webp"></div>
+          <h3>俄罗斯方块</h3><p>旋转、落下，试试一次消掉四行。</p>
+        </a>
+        <a class="card study" data-category="study" data-keys="五年级 小学 国语 写字 听写 复习 中文" href="https://chinese.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>学习成长</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/chinese.webp"></div>
+          <h3>五上语文打卡</h3><p>练汉字、读词语，回顾易错的题。</p>
+        </a>
+        <a class="card studio" data-category="studio" data-keys="二维码 生成器 品牌 扫码" href="https://qrcode.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>影像创作</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/qrcode.webp"></div>
+          <h3>QR Logo Studio</h3><p>给二维码加上自己的标志和配色。</p>
+        </a>
+        <a class="card travel" data-category="travel" data-keys="差旅 出差 打包 行李 旅游 库存" href="https://slashpack.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>旅行出行</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/slashpack.webp"></div>
+          <h3>一刀行囊</h3><p>按目的地和行程整理出发前的清单。</p>
+        </a>
+        <a class="card fun" data-category="fun" data-keys="恐龙 跳跃 跑步" href="https://dinosaur-run.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>游戏乐园</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/dinosaur-run.webp"></div>
+          <h3>霸王龙跑酷</h3><p>跃过障碍，看看小恐龙能跑多远。</p>
+        </a>
+        <a class="card life" data-category="life" data-keys="理财 账本 账单 财务 收入 支出 记帐" href="https://wealth.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>日常生活</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/wealth.webp"></div>
+          <h3>我的记账小管家</h3><p>记下收支，看看家庭资产的变化。</p>
+        </a>
+        <a class="card study" data-category="study" data-keys="小学 数学 算术 加减乘除" href="https://maths.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>学习成长</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/maths.webp"></div>
+          <h3>小小口算家</h3><p>来一轮口算，练练速度和准确率。</p>
+        </a>
+        <a class="card studio" data-category="studio" data-keys="设计 参考 示例库 字体" href="https://design.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>影像创作</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/design.webp"></div>
+          <h3>DESIGN.md</h3><p>翻看品牌示例，找配色与排版灵感。</p>
+        </a>
+        <a class="card fun" data-category="fun" data-keys="飞机 飞行 障碍" href="https://helicopter.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>游戏乐园</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/helicopter.webp"></div>
+          <h3>峡谷直升机</h3><p>控制飞行高度，穿过狭窄的峡谷。</p>
+        </a>
+        <a class="card tools" data-category="tools" data-keys="可用性 地区 办公 微软" href="https://copilot.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>效率工具</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/copilot.webp"></div>
+          <h3>Copilot 打卡</h3><p>记录各地 Outlook 里 Copilot 的可用情况。</p>
+        </a>
+        <a class="card study" data-category="study" data-keys="不规则 动词 变化 单词 课程" href="https://verb.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>学习成长</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/verb.webp"></div>
+          <h3>英语学习宇宙</h3><p>探索动词星球，按进度复习课内词汇。</p>
+        </a>
+        <a class="card life" data-category="life" data-keys="每日 资讯 阅读 新闻 Singapore" href="https://newsmonitor.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>日常生活</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/newsmonitor.webp"></div>
+          <h3>新加坡新闻监测</h3><p>浏览多家媒体每天的新加坡报道。</p>
+        </a>
+        <a class="card studio" data-category="studio" data-keys="摄影 相片 照片 投屏 设备 阅读" href="https://airpage.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>影像创作</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/airpage.webp"></div>
+          <h3>便阅 AirPage</h3><p>手机扫码，把图片送到便阅屏幕。</p>
+        </a>
+        <a class="card study" data-category="study" data-keys="语法 练习 每日" href="https://english-grammar.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>学习成长</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/english-grammar.webp"></div>
+          <h3>Grammar Daily</h3><p>每天一组语法练习，巩固英语句型。</p>
+        </a>
+        <a class="card fun" data-category="fun" data-keys="音乐 指法 键位" href="https://typingflash.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>游戏乐园</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/typingflash.webp"></div>
+          <h3>节奏打字</h3><p>跟着节拍敲键盘，挑战手速和反应。</p>
+        </a>
+        <a class="card life" data-category="life" data-keys="阅读 读书 EPUB TXT 设备" href="https://muse-deliver.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>日常生活</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/muse-deliver.webp"></div>
+          <h3>Muse 投递</h3><p>把文字和电子书送到一刀兄传书。</p>
+        </a>
+        <a class="card study" data-category="study" data-keys="记忆 英语 背单词 英文" href="https://english-slashword.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>学习成长</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/english-slashword.webp"></div>
+          <h3>SlashWord</h3><p>学习新单词，复习记得不牢的词汇。</p>
+        </a>
+        <a class="card study" data-category="study" data-keys="键盘 练字 输入 打字" href="https://typing.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>学习成长</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/typing.webp"></div>
+          <h3>键盘英雄</h3><p>熟悉键位和指法，提升打字速度。</p>
+        </a>
+        <a class="card fun" data-category="fun" data-keys="雪景 自然 互动 3D 三维 风景" href="https://snowman.slashbro.top/" target="_blank" rel="noopener noreferrer">
+          <span class="category"><i></i>游戏乐园</span><span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></span>
+          <div class="art"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="/static/art/snowman.webp"></div>
+          <h3>雪落林间</h3><p>走进冬日森林，和雪人一起看雪。</p>
+        </a>
+      </div>
+      <div class="empty" hidden><p>没有找到匹配的作品</p><button type="button" class="secondary">清除筛选</button></div>
+    </section>
+  </main>
+  <footer class="wrap"><p>© 2027 Slashbro · 一刀兄</p><a href="#top">回到顶部 ↑</a></footer>
+  <dialog id="signin" aria-labelledby="signin-title">
+    <button class="close" aria-label="关闭"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12 M18 6 6 18"/></svg></button>
+    <p class="eyebrow"><b aria-hidden="true"></b> SLASHBRO</p>
+    <h2 id="signin-title">登录游乐场</h2>
+    <p id="help">使用语文打卡的账号和密码，跨站同步学习与工具记录。浏览作品无需登录。</p>
+    <form id="auth" method="post" action="/api/auth">
+      <label>账号<input autocomplete="username" name="username" placeholder="输入你的账号" required maxlength="24" autocapitalize="none" spellcheck="false"></label>
+      <label>密码<span class="field"><input autocomplete="current-password" name="password" placeholder="输入密码" type="password" required maxlength="256"><button class="reveal" type="button" aria-pressed="false" aria-label="显示密码"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12q10-15 20 0-10 15-20 0Z M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg></button></span></label>
+      <p id="error" role="alert"></p>
+      <button class="primary" type="submit">登录</button>
+    </form>
+    <div id="signed" hidden>
+      <p id="signed-info" role="status"></p>
+      <details class="manage"><summary>管理关联的原账号</summary>
+        <a href="https://wealth.slashbro.top/_account/manage">记账小管家 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></a>
+        <a href="https://copilot.slashbro.top/_account/manage">Copilot 打卡 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></a>
+        <a href="https://english-slashword.slashbro.top/_account/manage">SlashWord <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6 M6 6h12v12"/></svg></a>
+      </details>
+      <button id="logout" class="secondary">退出登录</button>
+    </div>
+  </dialog>
+  <noscript><link rel="stylesheet" href="/static/nojs.css"></noscript>
+</body>
 </html>

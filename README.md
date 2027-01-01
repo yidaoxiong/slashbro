@@ -1,13 +1,17 @@
-# Slashbro
+# 一刀兄的数字游乐场
 
-`slashbro.top` 的静态主页，通过 GitHub 连接 Cloudflare Pages 自动部署。
+[www.slashbro.top](https://www.slashbro.top/) 是无需登录的公开作品目录，按 Slashbro 的六色快门分组。22 个链接均在 HTML 内。搜索、分类、随机访问和账号菜单由原生 JavaScript 提供。
 
-## Cloudflare Pages
+## 发布
 
-- 项目名称：`slashbro`
-- 生产分支：`main`
-- 构建命令：留空
-- 构建输出目录：`.`
-- 自定义域名：`slashbro.top`
+GitHub 的 `main` 分支连接 Cloudflare Pages 的 `slashbro` 项目。构建输出目录为 `.`，无需安装前端依赖。仅 `/api/auth` 使用 Pages Functions，其余路径由 Pages 分发静态文件。登录通过已有的语文打卡服务完成。
 
-结构与 `yidaoxiong/maths` 使用的部署方式保持一致。
+## 页面资源
+
+`static/` 使用按原始比例缩放的品牌 PNG、两种尺寸的 WebP 主题图和按需加载的 22 张图标。网页无需下载 3D 模型、渲染库或视频。`og.png` 是分享预览。
+
+## 更新检查
+
+- 核对每张作品卡片的域名、功能描述、分类和搜索词。同步调整页面数量和分享预览。
+- 在手机和桌面检查搜索、分类、键盘焦点、随机访问和登录退出。
+- 账号服务故障时应仍能直接浏览作品目录。
