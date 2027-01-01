@@ -73,7 +73,10 @@ function reflect(user) {
   // These entrances include both a personal profile and the legacy edition.
   for (const card of cards) {
     const name = card.hostname.split('.')[0];
-    if (connected.includes(name) && web) card.pathname = '/_account/';
+    if (connected.includes(name) && web) {
+      // The word trainer also supports offline guest study.
+      card.pathname = name === 'english-slashword' && !who ? '/' : '/_account/';
+    }
   }
 }
 async function api(payload) {
